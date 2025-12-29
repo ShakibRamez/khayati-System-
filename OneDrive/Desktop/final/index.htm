@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Herai Piroz Constraction</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <!-- header -->
+    <header class="bg-white shadow-md">
+      <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+        <h1 class="text-2xl font-bold text-gray-700">Herai Piroz</h1>
+        <nav class="space-x-6">
+          <a href="#" class="text-gray-700 hover:text-blue-600">Home</a>
+          <a href="product.html" class="text-gray-700 hover:text-blue-600">Projects</a>
+          <a href="#" class="text-gray-700 hover:text-blue-600">Services</a>
+          <a href="#" class="text-gray-700 hover:text-blue-600">Contact us</a>
+          <a href="landing_page.html" class="text-gray-700 hover:text-blue-600">Landing Page</a>
+          <a href="loginform.html" class="text-gray-700 hover:text-blue-600">Login Form</a>
+
+        </nav>
+      </div>
+    </header>
+
+    <!-- hero Section -->
+    <section class="bg-gray-700 text-white py-16">
+      <div
+        class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between px-4"
+      >
+        <!-- text -->
+        <div class="md:w-1/2 space-y-6">
+          <h2 class="text-4xl font-extrabold leading-tight">
+            Building the future with professional design
+          </h2>
+          <p class="text-lg text-blue-100">
+            We specialize in building residential, commercial, and office
+            projects with the best materials and standards.
+          </p>
+          <a
+            href="#"
+            class="inline-block bg-white text-blue-700 px-6 py-3 rounded shadow hover:bg-blue-100 font-semibold"
+          >
+            Start of cooperation
+          </a>
+        </div>
+
+        <!-- image -->
+        <div class="md:w-1/2 mt-10 md:mt-0">
+          <img
+            src="https://images.unsplash.com/photo-1570129477492-45c003edd2be"
+            alt="building"
+            class="rounded-lg shadow-lg"
+          />
+        </div>
+      </div>
+    </section>
+    <!-- services Section -->
+    <section class="py-16 bg-gray-100">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-gray-800 mb-10">Services</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+          <!-- service 1 -->
+          <div
+            class="bg-white rounded-lg p-6 shadow hover:shadow-lg transition"
+          >
+            <img
+              src="https://www.constructiontuts.com/wp-content/uploads/2020/01/12-Biggest-Construction-Companies-in-the-World-1.jpg"
+              alt="Architectural design"
+              class="w-16 mx-auto mb-4"
+            />
+            <h3 class="text-xl font-semibold text-blue-700 mb-2">
+              Architectural design
+            </h3>
+            <p class="text-gray-600 text-sm">
+              Modern and principled design of residential and commercial
+              projects in compliance with all standards.
+            </p>
+          </div>
+
+          <!-- service 2 -->
+          <div
+            class="bg-white rounded-lg p-6 shadow hover:shadow-lg transition"
+          >
+            <img
+              src="data:image/jpeg;base64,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"
+              alt="Construction of the structure"
+              class="w-16 mx-auto mb-4"
+            />
+            <h3 class="text-xl font-semibold text-blue-700 mb-2">
+              Construction of the structure
+            </h3>
+            <p class="text-gray-600 text-sm">
+              Construction of various structures resistant to earthquakes,
+              humidity, and harsh environmental conditions.
+            </p>
+          </div>
+
+          <!-- service 3 -->
+          <div
+            class="bg-white rounded-lg p-6 shadow hover:shadow-lg transition"
+          >
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUB77MQ40ShQm6BgltfA9tGSLeC61XO7tjGQ&s"
+              alt="Engineering consulting"
+              class="w-16 mx-auto mb-4"
+            />
+            <h3 class="text-xl font-semibold text-blue-700 mb-2">
+              Engineering consulting
+            </h3>
+            <p class="text-gray-600 text-sm">
+              Providing specialized advice for starting, designing, and
+              implementing construction projects.
+            </p>
+          </div>
+
+          <!-- service 4 -->
+          <div
+            class="bg-white rounded-lg p-6 shadow hover:shadow-lg transition"
+          >
+            <img
+              src="https://s3da-design.com/wp-content/uploads/2022/06/construction-companies.jpg"
+              alt="Project supervision"
+              class="w-16 mx-auto mb-4"
+            />
+            <h3 class="text-xl font-semibold text-blue-700 mb-2">
+              Project supervision
+            </h3>
+            <p class="text-gray-600 text-sm">
+              Careful and phased monitoring to ensure construction quality and
+              project safety.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- about us section -->
+    <section class="py-20 bg-white">
+      <div
+        class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-10 items-center"
+      >
+        <!-- image -->
+        <div>
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDsClbjMnONo7kgvHSdSz3BMbalaBtfCRpBQ&s"
+            alt="Construction team"
+            class="rounded-lg shadow-lg"
+          />
+        </div>
+
+        <!-- text -->
+        <div>
+          <h2 class="text-3xl font-bold text-gray-800 mb-6">
+            About our company
+          </h2>
+          <p class="text-gray-600 mb-4 leading-relaxed">
+            We are a leading construction company with over<span
+              class="font-semibold text-blue-700"
+              >10 years of experience</span
+            >
+            In implementing large residential, commercial and office projects.
+            With a specialized and creative team, we prioritize quality,
+            accuracy and timing.
+          </p>
+          <p class="text-gray-600 mb-6">
+            Our goal is to provide innovative engineering solutions with the
+            highest construction standards so that customers can entrust their
+            projects to us with confidence.
+          </p>
+          <a
+            href="#contact"
+            class="inline-block bg-blue-700 text-white px-6 py-3 rounded shadow hover:bg-blue-800"
+          >
+            Contact us
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- projects -->
+    <section class="py-20 bg-gray-50">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-gray-800 mb-12">
+          Sample of our projects
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+          <!-- project 1 -->
+          <div
+            class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+              alt="first"
+              class="w-full h-56 object-cover"
+            />
+            <div class="p-4 text-right">
+              <h3 class="text-xl font-semibold text-blue-700">
+                Tavana residential tower
+              </h3>
+              <p class="text-gray-600 text-sm mt-1">Herat,Sharnaw</p>
+            </div>
+          </div>
+
+          <!-- project 2 -->
+          <div
+            class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1599423300746-b62533397364"
+              alt="second"
+              class="w-full h-56 object-cover"
+            />
+            <div class="p-4 text-right">
+              <h3 class="text-xl font-semibold text-blue-700">
+                Trade building
+              </h3>
+              <p class="text-gray-600 text-sm mt-1">Kabul, Sharnaw</p>
+            </div>
+          </div>
+
+          <!-- project 3 -->
+          <div
+            class="bg-white rounded-lg shadow hover:shadow-lg transition overflow-hidden"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1505691938895-1758d7feb511"
+              alt="third"
+              class="w-full h-56 object-cover"
+            />
+            <div class="p-4 text-right">
+              <h3 class="text-xl font-semibold text-blue-700">
+                Ariana Commercial Complex
+              </h3>
+              <p class="text-gray-600 text-sm mt-1">Kandahar,Aeno mena</p>
+            </div>
+          </div>
+        </div>
+
+        <!--  projects button -->
+        <div class="mt-10">
+          <a href="#" class="text-blue-700 hover:underline font-semibold"
+            >View all projects →</a
+          >
+        </div>
+      </div>
+    </section>
+    <!-- testimonials section -->
+    <section class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-gray-800 mb-12">
+          View all projects →
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-right">
+          <!-- testimonial 1 -->
+          <div
+            class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-md transition"
+          >
+            <p class="text-gray-700 mb-4 leading-relaxed">
+              Working with the construction team was our best experience. Our
+              project was delivered right on time and the quality of the work
+              was excellent.
+            </p>
+            <div class="flex items-center justify-end">
+              <div class="ml-4 text-right">
+                <h4 class="text-blue-700 font-semibold">Ahmad Karini</h4>
+                <span class="text-sm text-gray-500">Owner of a residential project</span>
+              </div>
+              <img
+                src="https://randomuser.me/api/portraits/men/45.jpg"
+                class="w-12 h-12 rounded-full border-2 border-blue-600"
+                alt="ahmad karimi"
+              />
+            </div>
+          </div>
+
+          <!-- testimonial 2 -->
+          <div
+            class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-md transition"
+          >
+            <p class="text-gray-700 mb-4 leading-relaxed">
+              Very professional team, strong support and careful supervision of all stages of construction.
+We are really happy with our choice.</p>
+            <div class="flex items-center justify-end">
+              <div class="ml-4 text-right">
+                <h4 class="text-blue-700 font-semibold">Ahmad Anis</h4>
+                <span class="text-sm text-gray-500">Administrative project manager</span>
+              </div>
+              <img
+                src="https://randomuser.me/api/portraits/women/32.jpg"
+                class="w-12 h-12 rounded-full border-2 border-blue-600"
+                alt="ahmad anis"
+              />
+            </div>
+          </div>
+
+          <!-- testimonial 3 -->
+          <div
+            class="bg-gray-50 p-6 rounded-lg shadow hover:shadow-md transition"
+          >
+            <p class="text-gray-700 mb-4 leading-relaxed">
+              From design to project implementation, everything was done meticulously, professionally, and respectfully. I would 100% recommend.</p>
+            <div class="flex items-center justify-end">
+              <div class="ml-4 text-right">
+                <h4 class="text-blue-700 font-semibold">Reza Ahmadi</h4>
+                <span class="text-sm text-gray-500">Private sector investor</span>
+              </div>
+              <img
+                src="https://randomuser.me/api/portraits/men/12.jpg"
+                class="w-12 h-12 rounded-full border-2 border-blue-600"
+                alt="reza ahmadi"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- contact -->
+    <section id="contact" class="py-20 bg-gray-100">
+      <div
+        class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-10 items-start"
+      >
+        <!-- contact info -->
+        <div class="text-right">
+          <h2 class="text-3xl font-bold text-gray-800 mb-6">Contact us</h2>
+          <p class="text-gray-600 mb-4">
+Contact us for a free consultation or to register a collaboration request.
+          </p>
+          <ul class="text-gray-700 space-y-3 text-sm">
+            <li><strong>📍 Adreess:</strong> Herat, District 10, Ferdowsi Street</li>
+            <li><strong>📞 Phone Number:</strong> 0789 123 456</li>
+            <li><strong>✉️ Email</strong> info@company.com</li>
+          </ul>
+        </div>
+
+        <!-- contact form -->
+        <form class="bg-white p-8 rounded-lg shadow-md space-y-6 text-right">
+          <div>
+            <label class="block mb-1 text-gray-600 text-sm">Your Name</label>
+            <input
+              type="text"
+              class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+              placeholder="name"
+            />
+          </div>
+          <div>
+            <label class="block mb-1 text-gray-600 text-sm">Email</label>
+            <input
+              type="email"
+              class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+              placeholder="example@mail.com"
+            />
+          </div>
+          <div>
+            <label class="block mb-1 text-gray-600 text-sm">Your Message</label>
+            <textarea
+              rows="4"
+              class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+              placeholder="Details..."
+            ></textarea>
+          </div>
+          <button
+            type="submit"
+            class="bg-blue-700 text-white px-6 py-2 rounded hover:bg-blue-800"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+    <!-- footer -->
+    <footer class="bg-gray-800 text-gray-300 py-10">
+      <div
+        class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-10 text-right"
+      >
+        <!--  About -->
+        <div>
+          <h3 class="text-white text-xl font-bold mb-4">Herai Piroz Compnay</h3>
+            <p class="text-sm leading-relaxed">With years of experience in implementing construction projects, we are committed to quality, schedule, and customer satisfaction.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="text-white font-semibold mb-4">Quick access</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#" class="hover:text-white">Main page</a></li>
+            <li><a href="#services" class="hover:text-white">Our services</a></li>
+            <li>
+              <a href="#projects" class="hover:text-white">Sample projects</a>
+            </li>
+            <li><a href="#contact" class="hover:text-white">Contact us</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div>
+          <h4 class="text-white font-semibold mb-4">Contact information</h4>
+          <ul class="space-y-2 text-sm">
+            <li>📍 Kabul, District 10, Ferdowsi Street</li>
+            <li>📞 0789 123 456</li>
+            <li>✉️ info@company.com</li>
+          </ul>
+          <!-- Social Media -->
+          <div class="flex justify-end space-x-4 mt-4">
+            <a href="#" class="text-gray-400 hover:text-white"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" class="text-gray-400 hover:text-white"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="#" class="text-gray-400 hover:text-white"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div
+        class="mt-10 border-t border-gray-700 pt-4 text-center text-sm text-gray-500"
+      >
+        © 2025 Herai Piroz Construction Company. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>
